@@ -1,0 +1,34 @@
+FlashZwiggy order receipts will appear here after you place an order.
+FLASHZWIGGY - ORDER RECEIPT
+Order ID: 1001
+Customer: Poorva Kiran
+Phone: 5555555555
+Customer type: Regular
+--------------------------------
+Classic Veg Burger x 2 = Rs. 258.00
+Cold Coffee x 2 = Rs. 198.00
+--------------------------------
+Subtotal: Rs. 456.00
+Discount: Rs. 0.00
+Delivery fee: Rs. 30.00
+TOTAL: Rs. 486.00
+Placed at: 21-10-2026 23:50
+
+==============================
+FLASHZWIGGY - ORDER RECEIPT
+Order ID: 1002
+Customer: iii
+Phone: 8888888888
+Customer type: Regular
+--------------------------------
+Classic Veg Burger x 1 = Rs. 129.00
+Paneer Tikka Wrap x 1 = Rs. 159.00
+Margherita Pizza x 1 = Rs. 249.00
+--------------------------------
+Subtotal: Rs. 537.00
+Discount: Rs. 0.00
+Delivery fee: Rs. 30.00
+TOTAL: Rs. 567.00
+Placed at: 22-10-2026 11:58
+
+==============================

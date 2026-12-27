@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashZwiggy | Food delivered with a flash</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">F</span><span>Flash<span class="brand-accent">Zwiggy</span></span></a>
+    <nav><a href="#menu">Menu</a><a href="#checkout">Checkout</a></nav>
+    <a class="cart-pill" href="#checkout">Your cart <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD FOOD. ZERO FUSS.</p>
+        <h1>Your cravings,<br><span>at full speed.</span></h1>
+        <p class="hero-description">Fresh favourites, comforting classics and little treats — delivered with a flash.</p>
+        <a class="primary-button" href="#menu">Explore the menu <span>→</span></a>
+        <div class="hero-note"><span class="spark">✦</span> Made for your happy-food moments</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <div class="hero-emoji">🍔</div>
+        <div class="floating-tag tag-top">Freshly made ✨</div>
+        <div class="floating-tag tag-bottom">Fast. Fresh. Fabulous.</div>
+        <span class="decor decor-one">✦</span><span class="decor decor-two">✳</span>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">PICK YOUR HAPPY</p><h2>What's on the menu?</h2></div>
+        <p class="section-subtitle">Little bites. Big delight.</p>
+      </div>
+      <div id="menu-grid" class="menu-grid"><p class="loading">Loading today's menu…</p></div>
+    </section>
+
+    <section id="checkout" class="checkout-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">ALMOST THERE</p><h2>Your order</h2></div>
+        <span class="step-label">STEP 2 OF 2</span>
+      </div>
+      <div class="checkout-layout">
+        <div class="cart-panel panel">
+          <h3>Your basket <span id="basket-count" class="muted">(0 items)</span></h3>
+          <div id="cart-items" class="cart-items"><p class="empty-cart">Your basket is waiting for something delicious.</p></div>
+          <div class="bill-lines">
+            <div><span>Subtotal</span><strong id="subtotal">₹0.00</strong></div>
+            <div><span>Premium discount</span><strong id="discount">−₹0.00</strong></div>
+            <div><span>Delivery fee</span><strong id="delivery">₹0.00</strong></div>
+            <div class="bill-total"><span>Total</span><strong id="total">₹0.00</strong></div>
+          </div>
+          <p class="tiny-note">A ₹30 delivery fee applies to orders. Premium customers receive 10% off food subtotal.</p>
+        </div>
+        <form id="checkout-form" class="customer-panel panel">
+          <h3>Delivery details</h3>
+          <label for="customer-name">Your name</label>
+          <input id="customer-name" name="name" placeholder="e.g. Poorva" required maxlength="60">
+          <label for="customer-phone">Phone number</label>
+          <input id="customer-phone" name="phone" placeholder="e.g. 9876543210" required maxlength="15">
+          <label class="premium-option"><input type="checkbox" id="premium"> <span><strong>I'm a premium customer</strong><small>Get 10% off your food subtotal</small></span></label>
+          <button class="primary-button submit-button" type="submit">Place my order <span>→</span></button>
+          <p class="tiny-note">Demo project only: no real payment is collected.</p>
+          <div id="message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="/"><span class="brand-mark">F</span><span>Flash<span class="brand-accent">Zwiggy</span></span></a><p>Made with a little extra flavour. © FlashZwiggy</p><a href="#menu">Back to menu ↑</a></footer>
+  <script src="/script.js"></script>
+</body>
+</html>
